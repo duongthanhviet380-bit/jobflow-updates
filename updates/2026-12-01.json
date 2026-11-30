@@ -1,14 +1,6 @@
 {
   "date": "2026-12-01",
-  "summary": {
-    "date": "2026-12-01",
-    "jobs_added": 9,
-    "jobs_closed": 1,
-    "jobs_unconfirmed": 1,
-    "fairs_added": 0,
-    "fairs_updated": 2,
-    "note": "核心 A/B 复核在库岗均仍在招。海雀人力行政专员仍无法确认，不判关闭。"
-  },
+  "summary": "12-01 夜更（已修复后重发）：新增 9 条（腾讯音乐内容运营 3 岗、安克品牌传播专员/公共关系专员、TCL 海外新媒体运营/海外市场营销专员；比亚迪高级国际媒介专员/媒介专员为 11-30 误下线后重新核实仍在招，沿用原 ID），下线 1 条（欣旺达动力科技行政专员）；海雀人力行政专员仍无法确认，不判关闭。修复说明：夜更原稿误将全库 262 条当作 latest.json 发布且丢了大族激光下线记录、9 条新岗缺 jobUrl、比亚迪 2 条重复，已按 V19 滚动规则重建为 88 条。",
   "jobs": [
     {
       "id": "tme-content-ops-ai-creation-shenzhen-shanghai-2027",
@@ -25,7 +17,9 @@
       "recruitStatus": "在招",
       "checkedDate": "2026-12-01",
       "publishedDate": null,
-      "deadline": null
+      "deadline": null,
+      "jobUrl": "https://join.tencentmusic.com/campus/post-details/?id=15091",
+      "url": "https://join.tencentmusic.com/campus/post-details/?id=15091"
     },
     {
       "id": "tme-content-ops-creator-ecology-shenzhen-shanghai-2027",
@@ -40,7 +34,9 @@
       "sourceUrl": "https://join.tencentmusic.com/campus/post-details/?id=15092",
       "verificationStatus": "verified_open",
       "recruitStatus": "在招",
-      "checkedDate": "2026-12-01"
+      "checkedDate": "2026-12-01",
+      "jobUrl": "https://join.tencentmusic.com/campus/post-details/?id=15092",
+      "url": "https://join.tencentmusic.com/campus/post-details/?id=15092"
     },
     {
       "id": "tme-content-ops-podcast-shenzhen-shanghai-2027",
@@ -55,7 +51,9 @@
       "sourceUrl": "https://join.tencentmusic.com/campus/post-details/?id=15093",
       "verificationStatus": "verified_open",
       "recruitStatus": "在招",
-      "checkedDate": "2026-12-01"
+      "checkedDate": "2026-12-01",
+      "jobUrl": "https://join.tencentmusic.com/campus/post-details/?id=15093",
+      "url": "https://join.tencentmusic.com/campus/post-details/?id=15093"
     },
     {
       "id": "anker-brand-comms-multilingual-shenzhen-2027",
@@ -70,7 +68,9 @@
       "sourceUrl": "https://anker-in.jobs.feishu.cn/campushirecn/position/7676436713334573350/detail",
       "verificationStatus": "verified_open",
       "recruitStatus": "在招",
-      "checkedDate": "2026-12-01"
+      "checkedDate": "2026-12-01",
+      "jobUrl": "https://anker-in.jobs.feishu.cn/campushirecn/position/7676436713334573350/detail",
+      "url": "https://anker-in.jobs.feishu.cn/campushirecn/position/7676436713334573350/detail"
     },
     {
       "id": "anker-pr-specialist-shenzhen-2027",
@@ -85,41 +85,9 @@
       "sourceUrl": "https://anker-in.jobs.feishu.cn/campushirecn/position/7671183542810413339/detail",
       "verificationStatus": "verified_open",
       "recruitStatus": "在招",
-      "checkedDate": "2026-12-01"
-    },
-    {
-      "id": "byd-senior-international-media-shenzhen-2027",
-      "company": "比亚迪",
-      "title": "高级国际媒介专员",
-      "city": "深圳",
-      "category": "events",
-      "direction": "企业文化与员工活动",
-      "roleValidated": true,
-      "jobBrief": "协助海外公关活动、品牌本地化传播，搭建跨文化媒体/KOL 网络。",
-      "eligibility": "2027届，学历要求硕士，AI 内容创作经验加分。",
-      "sourceUrl": "https://job.byd.com/portal/pc/#/school/schoolPositionDetail?c5D/jN5BA+U7XNNabmJOrGcIFq7dg1u+IArfesxu9h54sEgBYlqG0CIYt+ReVLeM",
-      "verificationStatus": "verified_open",
-      "recruitStatus": "在招",
       "checkedDate": "2026-12-01",
-      "publishedDate": "2026-10-21",
-      "deadline": null
-    },
-    {
-      "id": "byd-media-specialist-shenzhen-2027",
-      "company": "比亚迪",
-      "title": "媒介专员",
-      "city": "深圳",
-      "category": "events",
-      "direction": "企业文化与员工活动",
-      "roleValidated": true,
-      "jobBrief": "媒体对接、日常活动对接、内容合作，支撑品牌/产品传播。",
-      "eligibility": "2027届。",
-      "sourceUrl": "https://job.byd.com/portal/pc/#/school/schoolPositionDetail?e5423Y7EwY4EeIg79asEAVCUYWWpEAGcTumBBtb640t4sEgBYlqG0CIYt+ReVLeM",
-      "verificationStatus": "verified_open",
-      "recruitStatus": "在招",
-      "checkedDate": "2026-12-01",
-      "publishedDate": "2026-10-21",
-      "deadline": null
+      "jobUrl": "https://anker-in.jobs.feishu.cn/campushirecn/position/7671183542810413339/detail",
+      "url": "https://anker-in.jobs.feishu.cn/campushirecn/position/7671183542810413339/detail"
     },
     {
       "id": "tcl-overseas-newmedia-ops-gz-zs-2027",
@@ -136,7 +104,9 @@
       "recruitStatus": "在招",
       "checkedDate": "2026-12-01",
       "publishedDate": "2026-09-12",
-      "deadline": null
+      "deadline": null,
+      "jobUrl": "",
+      "url": ""
     },
     {
       "id": "tcl-overseas-marketing-specialist-shenzhen-2027",
@@ -153,15 +123,74 @@
       "recruitStatus": "在招",
       "checkedDate": "2026-12-01",
       "publishedDate": "2026-08-23",
-      "deadline": null
+      "deadline": null,
+      "jobUrl": "",
+      "url": ""
+    },
+    {
+      "id": "byd-senior-international-media-specialist-shenzhen-2027",
+      "company": "比亚迪",
+      "title": "高级国际媒介专员",
+      "city": "深圳",
+      "category": "events",
+      "direction": "企业文化与员工活动",
+      "roleValidated": true,
+      "scopeReviewed": true,
+      "jobType": "2027 届正式校招",
+      "employerType": "制造 / 硬件龙头",
+      "ownership": "非国有控股上市公司",
+      "eligibility": "2027届；硕士，英文可作工作语言；中国语言文学类/新闻传播学类/戏剧与影视学类/艺术学类优先；CET-4 优先；熟悉 AI 图文生成工具优先",
+      "jobBrief": "协助策划、执行针对海外市场的公关活动；支持品牌海外本土化案例落地；跨文化沟通与资源协调，搭建并维护与本地、国外媒体、KOL 等关系网络。",
+      "jobUrl": "https://job.byd.com/portal/pc/#/school/schoolPositionDetail?c5D/jN5BA+U7XNNabmJOrGcIFq7dg1u+IArfesxu9h54sEgBYlqG0CIYt+ReVLeM",
+      "url": "https://job.byd.com/portal/pc/#/school/schoolPositionDetail?c5D/jN5BA+U7XNNabmJOrGcIFq7dg1u+IArfesxu9h54sEgBYlqG0CIYt+ReVLeM",
+      "source": "比亚迪官方校招站",
+      "sourceUrl": "https://job.byd.com/portal/pc/#/school/schoolPositionDetail?c5D/jN5BA+U7XNNabmJOrGcIFq7dg1u+IArfesxu9h54sEgBYlqG0CIYt+ReVLeM",
+      "checkedDate": "2026-12-01",
+      "verified": "2026-12-01",
+      "deadline": "",
+      "recruitStatus": "在招",
+      "verificationStatus": "verified_open",
+      "notes": "岗位方向国内/国际品牌营销及媒介公关、部门品牌公关。更新于 2026-10-21，页面未显示截止日期。 2026-11-27浏览器复核：2027届应届生列表中可检索到，深圳，2026-10-21 发布，带“申请职位”按钮、无关闭提示，仍在招（列表检索确认，未逐一打开加密详情页）。 2026-11-29浏览器复核：job.byd.com 2027 届全球校园招聘列表关键词检索仍在列，申请职位按钮在，深圳市。（站内类别筛选与翻页本次表现不稳定，以无类别筛选的关键词逐岗检索为准。） 2026-11-30浏览器复核：job.byd.com 2027 届全球校园招聘列表精确检索 Total 0（“媒介”模糊检索亦 Total 0），而同批 10 个在库比亚迪岗仍在列；已下线。证据为列表检索双 0，非详情页明确关闭。 2026-12-01补核纠正：11-30 因站内列表检索 Total 0 判为已下线，今晚核心复核证实该岗仍在列（详情链接与库内一致，发布 2026-10-21）；job.byd.com 搜索结果为懒加载，页面常先显 Total 0 再加载真实结果，Total 0 不能单独作为下线证据。11-30 的下线判断撤销，恢复为在招。"
+    },
+    {
+      "id": "byd-senior-media-specialist-shenzhen-2027",
+      "company": "比亚迪",
+      "title": "高级媒介专员",
+      "city": "深圳",
+      "category": "events",
+      "direction": "企业文化与员工活动",
+      "roleValidated": true,
+      "scopeReviewed": true,
+      "jobType": "2027 届正式校招",
+      "employerType": "制造 / 硬件龙头",
+      "ownership": "非国有控股上市公司",
+      "eligibility": "2027届；硕士，CET-4 及以上优先；新闻传播学类、公共关系类、汉语言文学、播音与主持相关专业优先",
+      "jobBrief": "商用车媒介内容合作和执行效果监控（媒体信息、商务交流、活动组织、关系维护）；传播规划统筹制定执行（方案、平台拓展、内容编写产出）。",
+      "jobUrl": "https://job.byd.com/portal/pc/#/school/schoolPositionDetail?gI2p+JbiHEdwTlozkCKjYgYuuM6kSYYACHKmNYkPCMF4sEgBYlqG0CIYt+ReVLeM",
+      "url": "https://job.byd.com/portal/pc/#/school/schoolPositionDetail?gI2p+JbiHEdwTlozkCKjYgYuuM6kSYYACHKmNYkPCMF4sEgBYlqG0CIYt+ReVLeM",
+      "source": "比亚迪官方校招站",
+      "sourceUrl": "https://job.byd.com/portal/pc/#/school/schoolPositionDetail?gI2p+JbiHEdwTlozkCKjYgYuuM6kSYYACHKmNYkPCMF4sEgBYlqG0CIYt+ReVLeM",
+      "checkedDate": "2026-12-01",
+      "verified": "2026-12-01",
+      "deadline": "",
+      "recruitStatus": "在招",
+      "verificationStatus": "verified_open",
+      "notes": "岗位方向传播推广/国内/国际品牌营销及媒介公关、部门意向商用车；“高级”仅为职级命名，仍为 2027 届应届生校招。更新于 2026-08-27，页面未显示截止日期。 2026-11-27浏览器复核：2027届应届生列表中可检索到，深圳，2026-08-27 发布，带“申请职位”按钮、无关闭提示，仍在招（列表检索确认，未逐一打开加密详情页）。 2026-11-29浏览器复核：job.byd.com 2027 届全球校园招聘列表关键词检索仍在列，申请职位按钮在，深圳市。（站内类别筛选与翻页本次表现不稳定，以无类别筛选的关键词逐岗检索为准。） 2026-11-30浏览器复核：job.byd.com 2027 届全球校园招聘列表精确检索 Total 0（“媒介”模糊检索亦 Total 0），而同批 10 个在库比亚迪岗仍在列；已下线。证据为列表检索双 0，非详情页明确关闭。 2026-12-01补核纠正：详情页直读正常加载，标题高级媒介专员，应届生/2027届，公共关系类，深圳市，更新 2026-08-27，硕士、CET-4 优先，红色“立即投递”按钮可见；11-30 的 Total 0 下线判断撤销，恢复为在招。"
     },
     {
       "id": "mfg-sunwoda-admin-shenzhen-2027",
+      "company": "欣旺达动力科技",
+      "title": "行政专员",
+      "city": "深圳",
+      "jobUrl": "https://career.nankai.edu.cn/recruitment/content/type/2/id/6059.html",
+      "url": "https://career.nankai.edu.cn/recruitment/content/type/2/id/6059.html",
       "action": "closed",
       "recruitStatus": "已下线",
       "verificationStatus": "closed",
       "checkedDate": "2026-12-01",
-      "note": "官网校招列表 https://sunwoda-evb.zhiye.com/campus/jobs 共 0 个职位，关键词“行政专员”亦 0，列表检索不到。"
+      "date": "2026-12-01",
+      "notes": "2026-12-01 夜更复核：官网列表 0 职位，下线（证据为列表 0，属弱证据，见运行记录）。"
     }
-  ]
+  ],
+  "fairs": []
 }
